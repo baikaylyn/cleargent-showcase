@@ -9,10 +9,13 @@
 <p align="center">
   <img alt="platform" src="https://img.shields.io/badge/platform-macOS%2011%2B-lightgrey">
   <img alt="version" src="https://img.shields.io/badge/version-1.4-blue">
-  <img alt="license" src="https://img.shields.io/badge/license-Proprietary-red">
+  <img alt="license" src="https://img.shields.io/badge/license-MIT-brightgreen">
 </p>
 
-> 本仓库仅用于产品展示与问题反馈，**不包含源代码**（闭源软件）。
+> **本项目已开源。** 源码、安装包与 Issue 都在 → <https://github.com/baikaylyn/cleargent>
+>
+> 本仓库保留为历史展示页，不再更新。
+
 
 ---
 
@@ -61,4 +64,4 @@ macOS 11.0 或更高版本。
 
 ## 许可与反馈
 
-见 [LICENSE](LICENSE)。这是专有软件，不是开源项目；安装包只在私有归档发布。功能建议与问题请通过 Issues 反馈。
+[MIT](LICENSE)。源码与安装包在 <https://github.com/baikaylyn/cleargent>。
